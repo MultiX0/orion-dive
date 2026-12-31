@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.multix0.orion_dive</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>Orion Dive</name>
+  <summary>Control your own computers from anywhere by talking to them</summary>
+  <summary xml:lang="ar">تحكّم بحواسيبك من أي مكان بمجرّد التحدّث إليها</summary>
+  <developer id="io.github.multix0">
+    <name>MultiX0</name>
+  </developer>
+  <description>
+    <p>
+      Say what you want on your phone, a handheld or another computer. You see the screen of your computer live, you see what is about to
+      be touched, and you can take over at any moment.
+    </p>
+    <p xml:lang="ar">
+      قل ما تريده من هاتفك أو من جهاز محمول أو من حاسوب آخر. ترى شاشة حاسوبك مباشرة، وترى ما سيُضغط قبل حدوثه، ويمكنك أن تتولّى الأمر في أي
+      لحظة.
+    </p>
+    <p>
+      Install it on two devices, enter a code, and one can control the other. There is no account. The devices talk to each other directly
+      and encrypted, and you use your own keys for the model and the voice.
+    </p>
+    <p xml:lang="ar">
+      ثبّته على جهازين وأدخل رمزًا، فيستطيع أحدهما التحكّم بالآخر. لا حاجة إلى حساب. يتواصل الجهازان مباشرة وباتصال مشفّر، وتستخدم مفاتيحك
+      الخاصة للنموذج وللصوت.
+    </p>
+  </description>
+  <launchable type="desktop-id">io.github.multix0.orion_dive.desktop</launchable>
+  <url type="homepage">https://github.com/MultiX0/orion-dive</url>
+  <url type="bugtracker">https://github.com/MultiX0/orion-dive/issues</url>
+  <url type="vcs-browser">https://github.com/MultiX0/orion-dive</url>
+  <provides>
+    <binary>orion-dive</binary>
+    <mediatype>x-scheme-handler/orion-dive</mediatype>
+  </provides>
+  <supports>
+    <control>pointing</control>
+    <control>keyboard</control>
+    <control>touch</control>
+    <control>voice</control>
+  </supports>
+  <branding>
+    <color type="primary" scheme_preference="dark">#09090b</color>
+  </branding>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="@VERSION@" date="@DATE@"/>
+  </releases>
+</component>

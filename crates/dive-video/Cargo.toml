@@ -1,0 +1,20 @@
+[package]
+name = "dive-video"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dive-host.workspace = true
+anyhow.workspace = true
+tokio.workspace = true
+fast_image_resize = "6"
+openh264 = "0.9"
+openh264-sys2 = "0.9"
+yuv = "0.8"
+
+[dev-dependencies]
+png = "0.18"
+
+[target.'cfg(target_os = "linux")'.dev-dependencies]
+libc = "0.2"

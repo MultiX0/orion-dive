@@ -1,0 +1,22 @@
+[package]
+name = "dive-link"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+dive-proto.workspace = true
+anyhow.workspace = true
+serde.workspace = true
+tokio.workspace = true
+argon2 = { version = "0.6", default-features = false, features = ["alloc", "zeroize"] }
+blake3 = "1"
+bytes = "1"
+getrandom = "0.4"
+iroh = { version = "1.7", default-features = false, features = ["portmapper", "tls-aws-lc-rs"] }
+rmp-serde = "1"
+rustls = { version = "0.23", default-features = false, features = ["aws-lc-rs"] }
+serde_bytes = "0.11"
+
+[dev-dependencies]
+tokio = { workspace = true, features = ["net"] }

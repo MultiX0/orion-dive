@@ -1,0 +1,17 @@
+target/
+build/
+.dart_tool/
+.idea/
+.vscode/
+__pycache__/
+*.log
+
+# Never in the repository
+*.env
+.env*
+*.key
+spend*.jsonl
+*.keystore
+*.jks
+key.properties
+local.properties

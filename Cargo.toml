@@ -1,0 +1,62 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "bins/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+dive-proto = { path = "crates/dive-proto" }
+dive-host = { path = "crates/dive-host" }
+dive-brain = { path = "crates/dive-brain" }
+dive-link = { path = "crates/dive-link" }
+dive-video = { path = "crates/dive-video" }
+dive-voice = { path = "crates/dive-voice" }
+dive-core = { path = "crates/dive-core" }
+anthropic = "0.5"
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "sync", "time", "process", "io-util", "signal", "net"] }
+
+[profile.dev]
+debug = "line-tables-only"
+
+[profile.dev.package."*"]
+debug = false
+
+# Pictures and sound are too slow to test without optimisation.
+[profile.dev.package.fast_image_resize]
+opt-level = 3
+[profile.dev.package.jpeg-encoder]
+opt-level = 3
+[profile.dev.package.dive-video]
+opt-level = 3
+[profile.dev.package.openh264-sys2]
+opt-level = 3
+[profile.dev.package.yuv]
+opt-level = 3
+[profile.dev.package.dive-voice]
+opt-level = 3
+[profile.dev.package.earshot]
+opt-level = 3
+[profile.dev.package.sonora-aec3]
+opt-level = 3
+[profile.dev.package.sonora-common-audio]
+opt-level = 3
+[profile.dev.package.sonora-fft]
+opt-level = 3
+[profile.dev.package.sonora-simd]
+opt-level = 3
+
+[profile.release]
+lto = "thin"
+codegen-units = 4
+strip = true
+panic = "unwind"
+
+# One change for Android, see third_party/netwatch/CHANGED.md.
+[patch.crates-io]
+netwatch = { path = "third_party/netwatch" }

@@ -1,0 +1,8 @@
+#!/bin/sh
+# The image holds two programs: the window, and `dived`, the one without a window.
+here=$(dirname "$(readlink -f "$0")")
+if [ "$1" = dived ]; then
+  shift
+  exec "$here/usr/bin/orion-dived" "$@"
+fi
+exec "$here/usr/bin/orion-dive" "$@"

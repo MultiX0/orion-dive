@@ -1,0 +1,16 @@
+[Desktop Entry]
+Type=Application
+Name=Orion Dive
+GenericName=Voice control for your computers
+GenericName[ar]=التحكّم بحواسيبك بالصوت
+Comment=Control your own computers from anywhere by talking to them
+Comment[ar]=تحكّم بحواسيبك من أي مكان بمجرّد التحدّث إليها
+Exec=orion-dive %u
+Icon=io.github.multix0.orion_dive
+Terminal=false
+Categories=Network;RemoteAccess;
+Keywords=remote;voice;assistant;control;
+Keywords[ar]=عن بعد;صوت;مساعد;تحكّم;
+MimeType=x-scheme-handler/orion-dive;
+StartupWMClass=io.github.multix0.orion_dive
+StartupNotify=true

@@ -1,0 +1,19 @@
+[package]
+name = "dive-ffi"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "orion_dive"
+crate-type = ["cdylib"]
+
+[dependencies]
+dive-core.workspace = true
+
+[target.'cfg(target_os = "android")'.dependencies]
+jni = "0.22"
+ndk-context = "0.1"
+
+[dev-dependencies]
+serde_json.workspace = true
